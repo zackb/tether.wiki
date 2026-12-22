@@ -5,6 +5,7 @@
 - **Dolphin** "Send with Tether" installed in right-click entry out of the box.
 - **Nautilus:** save `#!/bin/sh` + `exec tether-gtk --send "$@"` as `~/.local/share/nautilus/scripts/Send with Tether` and `chmod +x` it.
 - **Thunar:** Edit -> "Configure custom actions", command `tether-gtk --send %F`.
+- **Luciole:** save `#!/bin/sh` + `exec tether-gtk --send "$@"` as `~/.local/share/luciole/scripts/Send with Tether` and `chmod +x` it. It appears under right-click > Scripts.
 - From scripts: `tether send FILE --to "My iPhone"`.
 - [Dolphin integration](https://github.com/zackb/tether/issues/82) by @orychalk
 
